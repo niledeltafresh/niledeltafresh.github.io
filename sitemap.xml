@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://niledeltafresh.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://niledeltafresh.github.io/languages/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://niledeltafresh.github.io/ar/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://niledeltafresh.github.io/ar/"/><xhtml:link rel="alternate" hreflang="en" href="https://niledeltafresh.github.io/en/"/><xhtml:link rel="alternate" hreflang="nl" href="https://niledeltafresh.github.io/nl/"/><xhtml:link rel="alternate" hreflang="ru" href="https://niledeltafresh.github.io/ru/"/><xhtml:link rel="alternate" hreflang="de" href="https://niledeltafresh.github.io/de/"/><xhtml:link rel="alternate" hreflang="es" href="https://niledeltafresh.github.io/es/"/><xhtml:link rel="alternate" hreflang="it" href="https://niledeltafresh.github.io/it/"/><xhtml:link rel="alternate" hreflang="pl" href="https://niledeltafresh.github.io/pl/"/><xhtml:link rel="alternate" hreflang="fr" href="https://niledeltafresh.github.io/fr/"/><xhtml:link rel="alternate" hreflang="tr" href="https://niledeltafresh.github.io/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://niledeltafresh.github.io/"/>

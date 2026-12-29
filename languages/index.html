@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nile Delta Fresh — Languages</title>
+<meta name="description" content="Choose a language for the Nile Delta Fresh export site: Arabic, English, Dutch, Russian, German, Spanish, Italian, Polish, French, Turkish.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1710">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="lpage">
+<header class="lhead">
+  <a class="brand" href="../ar/"><span class="brand-mark"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 84 C36 69 34 44 50 20 C66 44 64 69 50 84 Z" fill="#1C4A35"/><g transform="rotate(-28 50 84)"><path d="M50 84 C36 69 34 44 50 20 C66 44 64 69 50 84 Z" fill="#2B6B4B"/></g><g transform="rotate(28 50 84)"><path d="M50 84 C36 69 34 44 50 20 C66 44 64 69 50 84 Z" fill="#2B6B4B"/></g><path d="M27 88 C38 95 62 95 73 88" fill="none" stroke="#B8832F" stroke-width="4.6" stroke-linecap="round"/></svg></span>
+    <span class="brand-txt"><strong>Nile Delta Fresh</strong><small>Egyptian growers &amp; export</small></span></a>
+  <a class="lback" id="lback" href="../ar/"><span class="lback-ar" aria-hidden="true">&#8592;</span><span id="lback-t">رجوع</span></a>
+</header>
+<main class="lwrap">
+  <h1 id="ltitle">اختر لغتك</h1>
+  <div class="lgrid"><a class="lcard2" href="../ar/" data-lang="ar" lang="ar" dir="rtl"><span class="l2-native">العربية</span><span class="l2-name">Arabic</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../en/" data-lang="en" lang="en" dir="ltr"><span class="l2-native">English</span><span class="l2-name">English</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../nl/" data-lang="nl" lang="nl" dir="ltr"><span class="l2-native">Nederlands</span><span class="l2-name">Dutch</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../ru/" data-lang="ru" lang="ru" dir="ltr"><span class="l2-native">Русский</span><span class="l2-name">Russian</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../de/" data-lang="de" lang="de" dir="ltr"><span class="l2-native">Deutsch</span><span class="l2-name">German</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../es/" data-lang="es" lang="es" dir="ltr"><span class="l2-native">Español</span><span class="l2-name">Spanish</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../it/" data-lang="it" lang="it" dir="ltr"><span class="l2-native">Italiano</span><span class="l2-name">Italian</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../pl/" data-lang="pl" lang="pl" dir="ltr"><span class="l2-native">Polski</span><span class="l2-name">Polish</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../fr/" data-lang="fr" lang="fr" dir="ltr"><span class="l2-native">Français</span><span class="l2-name">French</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a><a class="lcard2" href="../tr/" data-lang="tr" lang="tr" dir="ltr"><span class="l2-native">Türkçe</span><span class="l2-name">Turkish</span><span class="l2-arrow" aria-hidden="true">&#8594;</span></a></div>
+</main>
+<script>
+(function(){
+  var UI = {"ar": {"title": "اختر لغتك", "back": "رجوع", "cur": "أنت هنا", "dir": "rtl"}, "en": {"title": "Choose your language", "back": "Back", "cur": "You are here", "dir": "ltr"}, "nl": {"title": "Kies uw taal", "back": "Terug", "cur": "U bent hier", "dir": "ltr"}, "ru": {"title": "Выберите язык", "back": "Назад", "cur": "Вы здесь", "dir": "ltr"}, "de": {"title": "Sprache wählen", "back": "Zurück", "cur": "Sie sind hier", "dir": "ltr"}, "es": {"title": "Elija su idioma", "back": "Volver", "cur": "Está aquí", "dir": "ltr"}, "it": {"title": "Scegli la lingua", "back": "Indietro", "cur": "Sei qui", "dir": "ltr"}, "pl": {"title": "Wybierz język", "back": "Wstecz", "cur": "Jesteś tutaj", "dir": "ltr"}, "fr": {"title": "Choisissez votre langue", "back": "Retour", "cur": "Vous êtes ici", "dir": "ltr"}, "tr": {"title": "Dilinizi seçin", "back": "Geri", "cur": "Buradasınız", "dir": "ltr"}};
+  var p = new URLSearchParams(location.search).get('from');
+  try { if(!p) p = localStorage.getItem('ndf-lang'); } catch(e){}
+  if(!UI[p]) p = 'ar';
+  try { localStorage.setItem('ndf-lang', p); } catch(e){}
+  var u = UI[p];
+  document.documentElement.lang = p;
+  document.documentElement.dir = u.dir;
+  document.getElementById('ltitle').textContent = u.title;
+  document.getElementById('lback-t').textContent = u.back;
+  document.getElementById('lback').setAttribute('href', '../' + p + '/');
+  var cards = document.querySelectorAll('.lcard2');
+  for (var i=0;i<cards.length;i++){
+    if (cards[i].getAttribute('data-lang') === p){
+      cards[i].classList.add('on');
+      var tag = document.createElement('span');
+      tag.className = 'l2-now';
+      tag.textContent = u.cur;
+      cards[i].appendChild(tag);
+    }
+  }
+})();
+</script>
+</body>
+</html>
