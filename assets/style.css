@@ -692,3 +692,16 @@ body.rtl .faq-item p{line-height:1.9}
   .mo{font-size:9.5px}
   .mo b{font-size:10px}
 }
+
+/* ---------- quote CTA: guidance line instead of button-like chips ---------- */
+.asklabel{margin-top:18px;color:var(--gold-2);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+body.rtl .asklabel{letter-spacing:0;text-transform:none;font-size:13px}
+.chiplinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chiplink{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:9px 15px;border:1px solid rgba(255,255,255,.32);border-radius:999px;color:#fff;font-size:13.5px;text-decoration:none;transition:border-color .2s var(--ease),background .2s var(--ease)}
+.chiplink::after{content:"\203A";opacity:.7;font-size:15px;line-height:1}
+[dir="rtl"] .chiplink::after{content:"\2039"}
+.chiplink:hover,.chiplink:focus-visible{border-color:var(--gold-2);background:rgba(255,255,255,.08)}
+.chips,.chip{display:none}
+@media(max-width:560px){
+  .ctaband h2,.ctaband p,.askline{text-align:start}
+}
