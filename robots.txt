@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://niledeltafresh.com/sitemap.xml
+Sitemap: https://niledeltafresh.github.io/sitemap.xml
