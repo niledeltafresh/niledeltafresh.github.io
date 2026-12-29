@@ -112,6 +112,10 @@ body.rtl .hero-lead{font-size:clamp(15px,1.05vw,17.5px);line-height:1.9}
 .stat-v{font-family:var(--serif);font-size:clamp(27px,3vw,40px);line-height:1;color:#fff;letter-spacing:-.02em}
 body.rtl .stat-v{font-family:var(--ar);font-size:clamp(25px,2.8vw,36px)}
 .stat-l{margin-top:9px;color:rgba(255,255,255,.66);font-size:12px;letter-spacing:.07em;text-transform:uppercase}
+.stat-x{margin-top:8px;color:rgba(255,255,255,.58);font-size:12.5px;line-height:1.5;max-width:30ch}
+body.rtl .stat-x{font-size:13px;line-height:1.65;max-width:32ch}
+.stats .wrap{padding-bottom:clamp(16px,2vw,24px)}
+.stats-note{margin:0;padding-top:clamp(14px,1.8vw,20px);border-top:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.62);font-size:13px;line-height:1.55;max-width:82ch}
 body.rtl .stat-l{letter-spacing:0;text-transform:none;font-size:13.5px}
 
 /* ---------- section furniture ---------- */
