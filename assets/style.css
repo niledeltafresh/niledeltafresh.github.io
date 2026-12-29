@@ -776,3 +776,16 @@ body.rtl .foot-langs h3{letter-spacing:0;text-transform:none;font-size:13px}
 @media(max-width:760px){
   .foot-col--contact .foot-addr{padding-inline-start:27px}
 }
+
+/* ---------- footer language strip: edge fade instead of a hard cut ---------- */
+@media(max-width:640px){
+  .foot-langs-in{
+    scroll-behavior:smooth;
+    -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),transparent 100%);
+    mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),transparent 100%);
+  }
+  body.rtl .foot-langs-in{
+    -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),transparent 100%);
+    mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),transparent 100%);
+  }
+}
