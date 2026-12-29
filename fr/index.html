@@ -30,26 +30,30 @@
       <span class="brand-mark"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 84 C36 69 34 44 50 20 C66 44 64 69 50 84 Z" fill="#1C4A35"/><g transform="rotate(-28 50 84)"><path d="M50 84 C36 69 34 44 50 20 C66 44 64 69 50 84 Z" fill="#2B6B4B"/></g><g transform="rotate(28 50 84)"><path d="M50 84 C36 69 34 44 50 20 C66 44 64 69 50 84 Z" fill="#2B6B4B"/></g><path d="M27 88 C38 95 62 95 73 88" fill="none" stroke="#B8832F" stroke-width="4.6" stroke-linecap="round"/></svg></span>
       <span class="brand-txt"><strong>Nile Delta Fresh</strong><small>Producteurs et export égyptiens</small></span>
     </a>
-    <nav class="head-nav" aria-label="Site">
-      <a href="#products">Produits</a>
-      <a href="#capacity">Capacité</a>
-      <a href="#quality">Qualité</a>
-      <a href="#why">Pourquoi l&#x27;Égypte</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="head-cta">
-      <a class="lang-btn" href="../languages/?from=fr" aria-label="Langue">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>
-        <span>Langue</span>
-      </a>
-      <a class="btn btn-sm" href="#contact">Demander une offre</a>
-      <button class="burger" aria-expanded="false" aria-controls="mpanel" aria-label="Menu"><span></span><span></span></button>
+    <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="navPanel">
+      <span class="nav-btn-ico" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="nav-btn-t">Menu</span>
+    </button>
+    <div class="head-end">
+      <div class="lang-wrap">
+        <button class="lang-btn" id="langBtn" aria-expanded="false" aria-controls="langPanel" aria-haspopup="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg>
+          <span>Langue</span>
+          <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="lang-panel" id="langPanel" hidden>
+          <p class="lang-panel-t">Choisissez votre langue</p>
+          <div class="lang-grid"><a href="../ar/" class="" lang="ar" hreflang="ar"><b>العربية</b><small>Arabic</small></a><a href="../en/" class="" lang="en" hreflang="en"><b>English</b><small>English</small></a><a href="../nl/" class="" lang="nl" hreflang="nl"><b>Nederlands</b><small>Dutch</small></a><a href="../ru/" class="" lang="ru" hreflang="ru"><b>Русский</b><small>Russian</small></a><a href="../de/" class="" lang="de" hreflang="de"><b>Deutsch</b><small>German</small></a><a href="../es/" class="" lang="es" hreflang="es"><b>Español</b><small>Spanish</small></a><a href="../it/" class="" lang="it" hreflang="it"><b>Italiano</b><small>Italian</small></a><a href="../pl/" class="" lang="pl" hreflang="pl"><b>Polski</b><small>Polish</small></a><a href="../fr/" class="on" lang="fr" hreflang="fr"><b>Français</b><small>French</small></a><a href="../tr/" class="" lang="tr" hreflang="tr"><b>Türkçe</b><small>Turkish</small></a></div>
+        </div>
+      </div>
+      <a class="btn btn-sm btn-primary" href="#contact">Demander une offre</a>
     </div>
   </div>
-  <div class="mpanel" id="mpanel" hidden>
-    <nav><a href="#products">Produits</a><a href="#capacity">Capacité</a><a href="#quality">Qualité</a><a href="#why">Pourquoi l&#x27;Égypte</a><a href="#contact">Contact</a></nav>
-    <a class="mpanel-lang" href="../languages/?from=fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg><span>Langue</span></a>
-    <a class="btn btn-primary btn-full" href="#contact">Demander une offre</a>
+  <div class="nav-panel" id="navPanel" hidden>
+    <div class="nav-panel-in">
+      <nav aria-label="Site"><a href="#products"><i>01</i><span>Produits</span></a><a href="#capacity"><i>02</i><span>Capacité</span></a><a href="#quality"><i>03</i><span>Qualité</span></a><a href="#why"><i>04</i><span>Pourquoi l&#x27;Égypte</span></a><a href="#contact"><i>05</i><span>Contact</span></a></nav>
+      <div class="nav-panel-foot"><a class="btn btn-primary" href="#contact">Demander une offre</a></div>
+    </div>
   </div>
 </header>
 

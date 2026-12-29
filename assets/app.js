@@ -10,23 +10,46 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // mobile panel
-  var burger = document.querySelector('.burger');
-  var panel = document.getElementById('mpanel');
-  if (burger && panel) {
-    burger.addEventListener('click', function () {
-      var open = burger.getAttribute('aria-expanded') === 'true';
-      burger.setAttribute('aria-expanded', String(!open));
-      if (open) { panel.setAttribute('hidden', ''); }
-      else { panel.removeAttribute('hidden'); }
+  // menu panel + language panel
+  var navBtn = document.getElementById('navBtn');
+  var navPanel = document.getElementById('navPanel');
+  var langBtn = document.getElementById('langBtn');
+  var langPanel = document.getElementById('langPanel');
+
+  function setOpen(btn, panel, open) {
+    if (!btn || !panel) return;
+    btn.setAttribute('aria-expanded', String(open));
+    if (open) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); }
+  }
+  function isOpen(btn) { return btn && btn.getAttribute('aria-expanded') === 'true'; }
+  function closeAll() { setOpen(navBtn, navPanel, false); setOpen(langBtn, langPanel, false); }
+
+  if (navBtn && navPanel) {
+    navBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = isOpen(navBtn);
+      closeAll();
+      setOpen(navBtn, navPanel, !open);
     });
-    panel.addEventListener('click', function (e) {
-      if (e.target.closest('a')) {
-        burger.setAttribute('aria-expanded', 'false');
-        panel.setAttribute('hidden', '');
-      }
+    navPanel.addEventListener('click', function (e) {
+      if (e.target.closest('a')) closeAll();
     });
   }
+  if (langBtn && langPanel) {
+    langBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = isOpen(langBtn);
+      closeAll();
+      setOpen(langBtn, langPanel, !open);
+    });
+  }
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-panel') || e.target.closest('.lang-panel') || e.target.closest('#navBtn') || e.target.closest('#langBtn')) return;
+    closeAll();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll();
+  });
 
   // reveal on scroll
   var items = document.querySelectorAll('.reveal');
