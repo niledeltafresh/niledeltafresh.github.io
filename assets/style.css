@@ -675,3 +675,20 @@ body.rtl .faq-item p{line-height:1.9}
 @media(max-width:760px){
   .srow,.faq-item{grid-template-columns:1fr;gap:8px}
 }
+
+/* ---------- quote page ---------- */
+.phead-slim{padding-bottom:clamp(10px,1.6vw,18px)}
+.phead-slim + .contact{margin-top:clamp(14px,2vw,26px)}
+.contact .crows{margin-top:clamp(16px,2vw,24px)}
+
+/* ---------- review fixes ---------- */
+.srow .season-grid{max-width:none;grid-template-columns:repeat(auto-fit,minmax(72px,1fr))}
+.srow .season-grid .mo{padding:9px 2px 8px}
+[dir="rtl"] .link-arrow span{display:inline-block;transform:scaleX(-1)}
+[dir="rtl"] .link-arrow:hover span{transform:scaleX(-1) translateX(-4px)}
+.phead .eyebrow{margin-bottom:clamp(10px,1.2vw,16px)}
+@media(max-width:760px){
+  .srow .season-grid{grid-template-columns:repeat(auto-fit,minmax(58px,1fr))}
+  .mo{font-size:9.5px}
+  .mo b{font-size:10px}
+}
