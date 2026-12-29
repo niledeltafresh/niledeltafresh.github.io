@@ -21,7 +21,7 @@
     btn.setAttribute('aria-expanded', String(open));
     if (open) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); }
   }
-  function isOpen(btn) { return btn && btn.getAttribute('aria-expanded') === 'true'; }
+  function isOpen(btn) { return !!btn && btn.getAttribute('aria-expanded') === 'true'; }
   function closeAll() { setOpen(navBtn, navPanel, false); setOpen(langBtn, langPanel, false); }
 
   if (navBtn && navPanel) {
@@ -48,11 +48,15 @@
     closeAll();
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeAll();
+    if (e.key !== 'Escape') return;
+    var wasOpen = isOpen(navBtn) || isOpen(langBtn);
+    closeAll();
+    if (wasOpen && document.activeElement && document.activeElement.blur) document.activeElement.blur();
   });
 
-  // reveal on scroll
+  // reveal on scroll (content stays visible if this script never runs)
   var items = document.querySelectorAll('.reveal');
+  window.__revReady = true;
   if ('IntersectionObserver' in window && items.length) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -73,7 +77,8 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var phone = form.getAttribute('data-wa');
-      var labels = JSON.parse(form.getAttribute('data-labels') || '{}');
+      var labels = {};
+      try { labels = JSON.parse(form.getAttribute('data-labels') || '{}'); } catch (err) { labels = {}; }
       var order = ['name', 'company', 'country', 'product', 'volume', 'message'];
       var lines = [];
       order.forEach(function (k) {
@@ -81,8 +86,10 @@
         if (!field || !field.value.trim()) return;
         lines.push((labels[k] || k) + ': ' + field.value.trim());
       });
-      var text = lines.join('\n');
-      window.open('https://wa.me/' + phone + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      var url = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(lines.join('\n'));
+      var win = null;
+      try { win = window.open(url, '_blank', 'noopener'); } catch (err) { win = null; }
+      if (!win) { window.location.href = url; }
     });
   }
 })();
