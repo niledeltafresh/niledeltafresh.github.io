@@ -781,11 +781,24 @@ body.rtl .foot-langs h3{letter-spacing:0;text-transform:none;font-size:13px}
 @media(max-width:640px){
   .foot-langs-in{
     scroll-behavior:smooth;
-    -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),transparent 100%);
-    mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 30px),transparent 100%);
+    -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 46px),transparent 100%);
+    mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 46px),transparent 100%);
   }
   body.rtl .foot-langs-in{
-    -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),transparent 100%);
-    mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 30px),transparent 100%);
+    -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 46px),transparent 100%);
+    mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 46px),transparent 100%);
   }
+}
+
+/* ---------- home stats: numbers readable at a glance ---------- */
+.stat-v bdi{unicode-bidi:isolate;direction:ltr;display:inline-block}
+.stats .stat-v{font-size:clamp(30px,3.4vw,44px);letter-spacing:0}
+body.rtl .stats .stat-v{font-size:clamp(28px,3.2vw,40px)}
+@media(max-width:900px){
+  .stats .stat-v{font-size:clamp(30px,7.4vw,38px)}
+  body.rtl .stats .stat-v{font-size:clamp(29px,7vw,36px)}
+}
+@media(max-width:480px){
+  .stats .stat-v{font-size:31px}
+  body.rtl .stats .stat-v{font-size:30px}
 }
